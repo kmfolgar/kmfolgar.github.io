@@ -36,7 +36,7 @@ Division of Cancer Epidemiology and Genetics (DCEG)**, **U.S. National Cancer In
 career he conducted research at **INCAP's CIIPEC** in Guatemala City and received training in population-level
 physical activity measurement at the **National Institute of Public Health** in Mexico.
 
-His research portfolio spans mortality and life expectancy inequalities, COVID-19 excess mortality, hepatic
+Before his current focus, his research spanned mortality and life expectancy inequalities, COVID-19 excess mortality, hepatic
 disease disparities, healthcare access, and urban determinants of health across Latin American cities. He
 published the first quantitative description of excess mortality in Guatemala during the COVID-19 pandemic
 and contributed to the first multi-country comparison of excess mortality across Latin American nations.

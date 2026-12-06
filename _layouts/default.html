@@ -7,12 +7,23 @@
   <title>{% if page.title and page.title != "Home" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
   <meta name="author" content="Kevin Martínez-Folgar">
-  <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}">
-  <meta property="og:description" content="{{ site.description }}">
+  {% capture page_desc %}{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}{% endcapture %}
+  {% capture page_title %}{% if page.title and page.title != "Home" %}{{ page.title }} · {% endif %}{{ site.title }}{% endcapture %}
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ page_title | strip }}">
+  <meta property="og:description" content="{{ page_desc | strip }}">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  {% assign og_art = site.data.art[page.hero] | default: site.data.art.wheatfield %}
-  <meta property="og:image" content="{{ site.url }}/images/art/{{ og_art.file }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+  <meta property="og:image" content="{{ site.url }}/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kevin Martínez-Folgar, MD, PhD, over Van Gogh's Wheat Field with Cypresses">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@{{ site.twitter_username }}">
+  <meta name="twitter:title" content="{{ page_title | strip }}">
+  <meta name="twitter:description" content="{{ page_desc | strip }}">
+  <meta name="twitter:image" content="{{ site.url }}/images/share.jpg">
   <meta name="theme-color" content="#0e0e0e">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

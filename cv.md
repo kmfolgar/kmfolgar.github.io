@@ -10,10 +10,9 @@ kicker: Curriculum vitae
 
 # Kevin Martínez-Folgar, MD, PhD
 
-**Physician-scientist** with research in cancer epidemiology, molecular approaches, and data science,
-focused on understanding why cancer burdens are distributed unequally across populations. Work integrates
-global cancer surveillance, exposomic and biomarker frameworks, and AI-enabled analytic workflows to
-generate evidence for policy and clinical practice.
+**Physician-scientist** focused on global childhood cancer epidemiology, using cancer surveillance as a tool
+for change. Brings a background in cancer disparities, molecular epidemiology and biomarker approaches, and
+AI-enabled analytic workflows to generate evidence that health systems can act on.
 
 **Contact:** [GitHub](https://github.com/kmfolgar) · [ORCID](https://orcid.org/0000-0001-9262-298X) · [Google Scholar](https://scholar.google.com/citations?user=cAUPpBgAAAAJ)
 
@@ -43,7 +42,7 @@ University of San Carlos of Guatemala
 
 **Scientist, 2026–Present**
 Cancer Surveillance Branch, International Agency for Research on Cancer (IARC), WHO — Lyon, France
-*Global cancer epidemiology, pediatric cancer surveillance, and molecular epidemiology at a global scale.*
+*Childhood cancer surveillance within global cancer epidemiology.*
 
 **Postdoctoral Research Fellow, 2025–2026**
 Metabolic Epidemiology Branch, Division of Cancer Epidemiology and Genetics, NCI/NIH
@@ -65,9 +64,9 @@ INCAP Research Center for Prevention of Chronic Diseases (CIIPEC), Guatemala Cit
 
 ## Core Methods &amp; Skills
 
+- Childhood cancer surveillance
 - Cancer epidemiology and global cancer surveillance
 - Cancer disparities and cancer outcomes research
-- Infection-related and gastrointestinal malignancies
 - Molecular epidemiology and biomarker approaches
 - Proteomics
 - Social epidemiology and urban health
