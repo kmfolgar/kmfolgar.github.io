@@ -2,6 +2,8 @@
 layout: page
 title: "Publications"
 permalink: /publications/
+hero: bible
+kicker: Selected work
 ---
 
 An up-to-date list is also available on [Google Scholar](https://scholar.google.com/citations?user=cAUPpBgAAAAJ) and [PubMed](https://www.ncbi.nlm.nih.gov/myncbi/kevin.martinez-folgar.1/bibliography/public/).

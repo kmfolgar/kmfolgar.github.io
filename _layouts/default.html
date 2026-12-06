@@ -11,27 +11,33 @@
   <meta property="og:description" content="{{ site.description }}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  <meta name="theme-color" content="#0B1622">
+  {% assign og_art = site.data.art[page.hero] | default: site.data.art.wheatfield %}
+  <meta property="og:image" content="{{ site.url }}/images/art/{{ og_art.file }}">
+  <meta name="theme-color" content="#0e0e0e">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,500;100,600;112,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
 </head>
-<body>
+<body class="{% if page.home %}is-home{% endif %}">
 
-  <div id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip" href="#main-content">Skip to content</a>
 
-  <header class="site-header on-dark" id="site-header">
-    <div class="shell site-header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">Kevin Martínez-Folgar</a>
-      <nav class="top-nav" aria-label="Primary navigation">
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/about/' | relative_url }}">About</a>
-        <a href="{{ '/publications/' | relative_url }}">Publications</a>
-        <a href="{{ '/cv/' | relative_url }}">CV</a>
-        <a href="{{ '/appearances/' | relative_url }}">Media</a>
-        <a href="{{ '/projects/' | relative_url }}">Projects</a>
-      </nav>
+  <header class="site-header" id="site-header">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+    <label for="nav-toggle" class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></label>
+    <a class="brand" href="{{ '/' | relative_url }}">Kevin Martínez-Folgar</a>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/publications/' | relative_url }}">Publications</a>
+      <a href="{{ '/cv/' | relative_url }}">CV</a>
+      <a href="{{ '/appearances/' | relative_url }}">Media</a>
+      <a href="{{ '/projects/' | relative_url }}">Projects</a>
+    </nav>
+    <div class="header-links">
+      <a href="https://orcid.org/{{ site.orcid }}" target="_blank" rel="noopener">ORCID</a>
+      <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn-accent" href="{{ site.google_scholar }}" target="_blank" rel="noopener">Google Scholar</a>
     </div>
   </header>
 
@@ -40,66 +46,39 @@
   </main>
 
   <footer class="site-footer">
-    <div class="shell site-footer-inner">
-      <p class="footer-copy">&copy; {{ "now" | date: "%Y" }} Kevin Martínez-Folgar, MD, PhD</p>
-      <div class="footer-links">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-head">Contact &amp; profiles</p>
+        <p class="footer-muted">Cancer Surveillance Branch<br>International Agency for Research on Cancer (IARC), WHO<br>Lyon, France</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ '/publications/' | relative_url }}">Publications</a>
+        <a href="{{ '/cv/' | relative_url }}">CV</a>
+        <a href="{{ '/appearances/' | relative_url }}">Media &amp; appearances</a>
+        <a href="{{ '/projects/' | relative_url }}">Projects</a>
+      </nav>
+      <div class="footer-buttons">
         <a href="{{ site.google_scholar }}" target="_blank" rel="noopener">Google Scholar</a>
         <a href="https://orcid.org/{{ site.orcid }}" target="_blank" rel="noopener">ORCID</a>
         <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
+    <p class="footer-legal">&copy; {{ "now" | date: "%Y" }} Kevin Martínez-Folgar, MD, PhD · Artworks are in the public domain, see <a href="{{ '/credits/' | relative_url }}">image credits</a></p>
   </footer>
 
   <script>
-    // ── Scroll progress ───────────────────────────────────────
-    const bar    = document.getElementById('scroll-progress');
-    const header = document.getElementById('site-header');
-
-    // Detect if homepage (has .opener section)
-    const hasOpener = !!document.querySelector('.opener');
-
-    function onScroll() {
-      const st  = window.scrollY;
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      bar.style.width = max > 0 ? (st / max * 100) + '%' : '0%';
-
-      // Header theme switch
-      if (hasOpener) {
-        const openerH = document.querySelector('.opener')?.offsetHeight ?? 0;
-        if (st > openerH * 0.7) {
-          header.classList.replace('on-dark', 'on-light');
-        } else {
-          header.classList.replace('on-light', 'on-dark');
-        }
-      } else {
-        header.classList.replace('on-dark', 'on-light');
-      }
-    }
-
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll(); // init
-
-    // ── Scroll-reveal ─────────────────────────────────────────
-    const animEls = document.querySelectorAll('[data-animate]');
-    if (animEls.length) {
-      const obs = new IntersectionObserver(entries => {
-        entries.forEach(e => {
-          if (e.isIntersecting) {
-            e.target.classList.add('visible');
-            obs.unobserve(e.target);
-          }
-        });
-      }, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
-      animEls.forEach(el => obs.observe(el));
-    }
-
-    // ── Active nav ────────────────────────────────────────────
-    const cur = window.location.pathname.replace(/\/$/, '') || '/';
-    document.querySelectorAll('.top-nav a').forEach(a => {
-      const lp = new URL(a.href).pathname.replace(/\/$/, '') || '/';
-      if (lp === cur) a.classList.add('active');
-    });
+    (function () {
+      var header = document.getElementById('site-header');
+      function onScroll() { header.classList.toggle('scrolled', window.scrollY > 40); }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+      var cur = window.location.pathname.replace(/\/$/, '') || '/';
+      document.querySelectorAll('.top-nav a').forEach(function (a) {
+        var lp = new URL(a.href).pathname.replace(/\/$/, '') || '/';
+        if (lp === cur) a.setAttribute('aria-current', 'page');
+      });
+    })();
   </script>
-
 </body>
 </html>

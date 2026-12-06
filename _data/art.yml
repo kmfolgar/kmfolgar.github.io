@@ -1,0 +1,79 @@
+# Public-domain artworks used across the site. Images live in /images/art/.
+wheatfield:
+  file: vangogh-wheat-field-cypresses.jpg
+  artist: Vincent van Gogh
+  title: Wheat Field with Cypresses
+  year: "1889"
+  collection: The Metropolitan Museum of Art
+pissarro_winter:
+  file: pissarro-montmartre-winter.jpg
+  artist: Camille Pissarro
+  title: The Boulevard Montmartre on a Winter Morning
+  year: "1897"
+  collection: The Metropolitan Museum of Art
+vitruvian:
+  file: leonardo-vitruvian-man.jpg
+  artist: Leonardo da Vinci
+  title: Vitruvian Man
+  year: c. 1490
+  collection: Gallerie dell'Accademia, Venice
+stacks:
+  file: monet-stacks-of-wheat.jpg
+  artist: Claude Monet
+  title: Stacks of Wheat (End of Summer)
+  year: 1890–91
+  collection: The Art Institute of Chicago
+pissarro_night:
+  file: pissarro-montmartre-night.jpg
+  artist: Camille Pissarro
+  title: The Boulevard Montmartre at Night
+  year: "1897"
+  collection: The National Gallery, London
+bible:
+  file: vangogh-still-life-bible.jpg
+  artist: Vincent van Gogh
+  title: Still Life with Bible
+  year: "1885"
+  collection: Van Gogh Museum, Amsterdam
+almond:
+  file: vangogh-almond-blossom.jpg
+  artist: Vincent van Gogh
+  title: Almond Blossom
+  year: "1890"
+  collection: Van Gogh Museum, Amsterdam
+liberty:
+  file: delacroix-liberty.jpg
+  artist: Eugène Delacroix
+  title: Liberty Leading the People
+  year: "1830"
+  collection: Musée du Louvre
+seasons:
+  file: mucha-seasons.jpg
+  artist: Alphonse Mucha
+  title: The Seasons
+  year: "1896"
+  collection: Colour lithograph
+zodiac:
+  file: mucha-zodiac.jpg
+  artist: Alphonse Mucha
+  title: Zodiac
+  year: "1896"
+  collection: Colour lithograph
+lilies:
+  file: monet-water-lilies.jpg
+  artist: Claude Monet
+  title: Water Lilies
+  year: "1906"
+  collection: The Art Institute of Chicago
+parliament:
+  file: monet-parliament.jpg
+  artist: Claude Monet
+  title: Houses of Parliament, London
+  year: 1900–03
+  collection: The Art Institute of Chicago
+pond:
+  file: monet-water-lily-pond.jpg
+  artist: Claude Monet
+  title: Water Lily Pond
+  year: "1900"
+  collection: The Art Institute of Chicago

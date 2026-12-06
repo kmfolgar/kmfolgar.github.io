@@ -2,6 +2,8 @@
 title: "Projects"
 layout: page
 permalink: /projects/
+hero: seasons
+kicker: Data stories
 ---
 
 Data stories, visualizations, and interactive work. Each project is a standalone piece built to communicate research findings to broader audiences.
