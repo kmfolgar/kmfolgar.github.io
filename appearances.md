@@ -2,6 +2,9 @@
 title: "Media & Appearances"
 layout: page
 permalink: /appearances/
+hero: liberty
+kicker: Media & appearances
+hero_position: "50% 25%"
 ---
 
 Dr. Martínez-Folgar has been consulted as an expert source on epidemiology, COVID-19, and public health

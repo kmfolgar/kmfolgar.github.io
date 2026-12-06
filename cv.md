@@ -2,6 +2,8 @@
 title: "CV Highlights"
 layout: page
 permalink: /cv/
+hero: zodiac
+kicker: Curriculum vitae
 ---
 
 *Updated: March 2026.*

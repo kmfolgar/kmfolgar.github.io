@@ -2,6 +2,8 @@
 title: "About"
 layout: page
 permalink: /about/
+hero: almond
+kicker: About
 ---
 
 # Kevin Martínez-Folgar, MD, PhD
@@ -43,6 +45,21 @@ He applies multilevel modeling, causal inference, geospatial analysis, and molec
 workflows. A devoted data visualization enthusiast, he uses **R** (ggplot2) and **Python** (matplotlib) to
 make sense of data before it has words and to shape the evidence that informs public policy and clinical
 practice around cancer.
+
+---
+
+## What I study {#research}
+
+My work spans cancer epidemiology, molecular approaches, and data science, unified by one question:
+why are cancer burdens distributed unequally across populations?
+
+**Cancer Disparities & Global Surveillance.** Using population differences as a scientific instrument to understand why cancer occurs, in whom, and under what conditions. Population-level monitoring of incidence, mortality, and survival, from Latin American cities to global registries, as a tool for tracing causal pathways and informing prevention.
+
+**Molecular & Exposomic Approaches.** Integrating biomarker data, proteomics, and exposomic frameworks to understand how biological pathways mediate the effects of social and environmental exposures on cancer risk and progression. Linking population-level patterns to molecular mechanisms.
+
+**Data Science & AI in Epidemiology.** Reproducible analytic workflows in R and Python. Geospatial analysis, multilevel modeling, causal inference, and AI-assisted data pipelines, translating complex population data into evidence for policy and clinical practice.
+
+<p class="keywords">Cancer Epidemiology · Global Cancer Surveillance · Cancer Disparities · Molecular Epidemiology · Biomarker Approaches · Infection-Related Malignancies · Pediatric Cancer Surveillance · Health Equity · Geospatial Analysis · Causal Inference · AI-Assisted Analysis · Data Visualization</p>
 
 ---
 

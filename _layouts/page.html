@@ -1,8 +1,15 @@
 ---
 layout: default
 ---
-<div class="page-body">
-  <div class="shell-narrow" data-animate>
-    {{ content }}
+{% assign art = site.data.art[page.hero] | default: site.data.art.pond %}
+<section class="tile banner">
+  <img src="{{ '/images/art/' | append: art.file | relative_url }}" alt="{{ art.artist }}, {{ art.title }}" style="object-position: {{ page.hero_position | default: '50% 50%' }}">
+  <div class="cap">
+    <span class="tag">{{ page.kicker | default: "Kevin Martínez-Folgar" }}</span>
+    <h1 class="tt">{{ page.title }}</h1>
+    <p class="credit">{{ art.artist }}, <i>{{ art.title }}</i>, {{ art.year }} · {{ art.collection }}</p>
   </div>
+</section>
+<div class="prose">
+  {{ content }}
 </div>
