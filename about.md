@@ -9,10 +9,10 @@ kicker: About
 # Kevin Martínez-Folgar, MD, PhD
 <p class="page-role">Scientist &nbsp;·&nbsp; Cancer Surveillance Branch &nbsp;·&nbsp; International Agency for Research on Cancer (IARC), WHO &nbsp;·&nbsp; Lyon, France</p>
 
-Dr. Kevin Martínez-Folgar is a physician-epidemiologist originally from Guatemala whose work examines how
-contextual factors shape cancer risk and outcomes across populations, integrating
-**cancer surveillance**, **molecular epidemiology**, and **biomarker approaches** to understand the ways in
-which distinct conditions become biologically embedded in disease.
+Dr. Kevin Martínez-Folgar is a physician-epidemiologist originally from Guatemala whose work focuses on
+**childhood cancer**. He sees **cancer surveillance** as a tool for change rather than only a description of
+the burden: when registries and health systems can show which children are missed, diagnosed late, or lost
+to follow-up, they can act to close those gaps.
 
 He began his research career studying urban environments and chronic liver disease across Latin American cities,
 tracing how place, poverty, and social vulnerability translate into organ-level pathology. That trajectory led
@@ -20,13 +20,13 @@ him to cancer and to a core conviction: differences in who gets cancer, at what 
 are not random. They are structured. Studying that structure is fundamental to understanding cancer etiology
 and improving outcomes for everyone.
 
-Much of his work has focused on gastrointestinal and hepatological malignancies, including *H. pylori*,
+Much of his earlier work focused on gastrointestinal and hepatological malignancies, including *H. pylori*,
 stomach cancer, and liver cancer, as well as on how exposomic and metabolic frameworks can illuminate
-disparities across populations.
+disparities across populations. Together with his training in **molecular epidemiology** and
+**biomarker approaches**, that background shapes how he approaches childhood cancer.
 
 He is currently a Scientist at the **International Agency for Research on Cancer (IARC)** in Lyon, within the
-**Cancer Surveillance Branch**, where his work focuses on global cancer epidemiology with a particular
-emphasis on **pediatric cancer surveillance** and **molecular epidemiology at a global scale**.
+**Cancer Surveillance Branch**, where his work focuses on **childhood cancer surveillance** within global cancer epidemiology.
 
 Dr. Martínez-Folgar received his medical degree from the **University of San Carlos of Guatemala** and earned
 a **PhD in Epidemiology** from the Dornsife School of Public Health at **Drexel University**, where he was a
@@ -50,8 +50,12 @@ practice around cancer.
 
 ## What I study {#research}
 
-My work spans cancer epidemiology, molecular approaches, and data science, unified by one question:
+My focus is childhood cancer. The work below is the foundation I bring to it, unified by one question:
 why are cancer burdens distributed unequally across populations?
+
+**Childhood Cancer Surveillance.** Using surveillance as a tool for change, not only for description. Making
+sure every child with cancer is counted, and turning gaps in diagnosis, treatment, and survival into evidence
+that health systems can act on.
 
 **Cancer Disparities & Global Surveillance.** Using population differences as a scientific instrument to understand why cancer occurs, in whom, and under what conditions. Population-level monitoring of incidence, mortality, and survival, from Latin American cities to global registries, as a tool for tracing causal pathways and informing prevention.
 
@@ -59,7 +63,7 @@ why are cancer burdens distributed unequally across populations?
 
 **Data Science & AI in Epidemiology.** Reproducible analytic workflows in R and Python. Geospatial analysis, multilevel modeling, causal inference, and AI-assisted data pipelines, translating complex population data into evidence for policy and clinical practice.
 
-<p class="keywords">Cancer Epidemiology · Global Cancer Surveillance · Cancer Disparities · Molecular Epidemiology · Biomarker Approaches · Infection-Related Malignancies · Pediatric Cancer Surveillance · Health Equity · Geospatial Analysis · Causal Inference · AI-Assisted Analysis · Data Visualization</p>
+<p class="keywords">Childhood Cancer · Cancer Surveillance · Cancer Epidemiology · Cancer Disparities · Molecular Epidemiology · Biomarker Approaches · Health Equity · Geospatial Analysis · Causal Inference · AI-Assisted Analysis · Data Visualization</p>
 
 ---
 

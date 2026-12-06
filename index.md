@@ -21,41 +21,52 @@ hero: wheatfield
 <!-- ══ STATEMENT ═══════════════════════════════════════════════ -->
 <section class="statement">
   <div class="statement-inner">
+    <div class="lede-group">
     <p class="lede">Differences in who gets cancer, at what stage, and whether they survive are not random.</p>
+    <p class="lede">Every child with cancer deserves to be counted, diagnosed in time, and given the same chance to survive, wherever they are born.</p>
+    </div>
     <div class="statement-body">
-      <p>I argue that studying those differences is one of the most direct paths into understanding cancer.</p>
+      <p>I argue that studying those differences is one of the most direct paths into understanding cancer. Good surveillance shows where children are missed, diagnosed late, or lost along the way, and gives health systems the evidence they need to act. I see cancer surveillance as a tool for change, not only a way to describe how many children get sick.</p>
       <p>As physicians we act as lifeguards in a river, always pulling the drowning to shore. But one day we need to ask who (or what) is throwing so many people into the river? I was treating patients daily, but one day I wanted to understand the <strong>why’s</strong>. So I became an epidemiologist. I am a physician-scientist born in Guatemala and trained in Guatemala and the United States, and my work tries to answer Geoffrey Rose’s fundamental question: <em>why does this patient have this disease, in this place, at this particular time?</em></p>
-      <p>My research integrates cancer surveillance, molecular epidemiology, and biomarker approaches to understand inequities in cancer outcomes and the ways in which social conditions become biologically embedded in disease. Much of my work has focused on disparities and hepato-gastro malignancies, but my broader goal is to understand how place, environment, and social context interact with biology to shape cancer etiology, risk, and treatment.</p>
+      <p>I come to childhood cancer research from years of work on cancer disparities, and the ways social conditions become biologically embedded in disease. That work taught me that differences in who gets cancer, at what stage, and whether they survive are not random. For children those differences are starkest: in high-income countries more than 80% of children with cancer are cured, while in many low- and middle-income countries fewer than 30% are.</p>
       <p>My work combines quantitative epidemiology with computational methods, using tools such as R, Python, Spark, geographic information systems, and AI-assisted workflows to translate complex data into insights that can inform public health policy and clinical practice.</p>
       <p><a class="more" href="{{ '/about/' | relative_url }}">Read more about me →</a></p>
     </div>
   </div>
 </section>
 
+<!-- ══ FOCUS ═══════════════════════════════════════════════════ -->
+<div class="full">
+<a class="tile tile-full" href="{{ '/about/' | relative_url }}#research">
+  <img src="{{ art }}{{ a.almond.file }}" alt="{{ a.almond.artist }}, {{ a.almond.title }}" style="object-position:50% 40%">
+  <div class="cap"><span class="tag">Childhood cancer</span><p class="tt">Global Surveillance as a tool for action</p></div>
+</a>
+</div>
+
 <!-- ══ MEET THE RESEARCHER ═════════════════════════════════════ -->
 <div class="full">
 <a class="tile tile-full tile-illustration" href="{{ '/about/' | relative_url }}">
   <img src="{{ '/images/kevin-who-illustration.jpeg' | relative_url }}" alt="Illustration of Kevin presenting at a lectern with a laptop showing ggplot2, in front of the WHO emblem and the flags of Costa Rica, Guatemala and Honduras" style="object-position:0% 30%">
-  <div class="cap"><span class="tag">Meet the researcher</span><p class="tt">Kevin Martínez-Folgar, MD, PhD</p><p class="sub">Physician-scientist born in Guatemala · Cancer surveillance, molecular epidemiology and biomarkers</p></div>
+  <div class="cap"><span class="tag">Meet the researcher</span><p class="tt">Kevin Martínez-Folgar, MD, PhD</p><p class="sub">Physician-scientist · Childhood cancer surveillance team at IARC</p></div>
 </a>
 </div>
 
-<!-- ══ RESEARCH ════════════════════════════════════════════════ -->
+<!-- ══ FOUNDATIONS ════════════════════════════════════════════════ -->
 <div class="two">
   <a class="tile" href="{{ '/about/' | relative_url }}#research">
     <img src="{{ art }}{{ a.pissarro_winter.file }}" alt="{{ a.pissarro_winter.artist }}, {{ a.pissarro_winter.title }}">
-    <div class="cap"><span class="tag">Research · Cancer epidemiology</span><p class="tt">Cancer disparities &amp; global surveillance</p><p class="sub">From Latin American cities to global registries</p></div>
+    <div class="cap"><span class="tag">Research Foundations · Cancer epidemiology</span><p class="tt">Cancer disparities &amp; global surveillance</p><p class="sub">From Latin American cities to global registries</p></div>
   </a>
   <a class="tile" href="{{ '/about/' | relative_url }}#research">
     <img src="{{ art }}{{ a.vitruvian.file }}" alt="{{ a.vitruvian.artist }}, {{ a.vitruvian.title }}" style="object-position:50% 42%">
-    <div class="cap"><span class="tag">Research · Molecular epidemiology</span><p class="tt">Molecular &amp; exposomic approaches</p><p class="sub">Biomarkers, proteomics and the exposome</p></div>
+    <div class="cap"><span class="tag">Research Foundations · Molecular epidemiology</span><p class="tt">Molecular &amp; exposomic approaches</p><p class="sub">Biomarkers, proteomics and the exposome</p></div>
   </a>
 </div>
 
 <div class="full">
 <a class="tile tile-full" href="{{ '/about/' | relative_url }}#research">
   <img src="{{ art }}{{ a.stacks.file }}" alt="{{ a.stacks.artist }}, {{ a.stacks.title }}">
-  <div class="cap"><span class="tag">Research · Methods</span><p class="tt">Data science &amp; AI in epidemiology</p><p class="sub">R, Python, Spark, GIS and AI-assisted workflows</p></div>
+  <div class="cap"><span class="tag">Research Foundations · Methods</span><p class="tt">Data science &amp; AI in epidemiology</p><p class="sub">R, Python, Spark, GIS and AI-assisted workflows</p></div>
 </a>
 </div>
 
@@ -69,13 +80,6 @@ hero: wheatfield
     <img src="{{ art }}{{ a.bible.file }}" alt="{{ a.bible.artist }}, {{ a.bible.title }}" style="object-position:45% 50%">
     <div class="cap"><span class="tag">All publications</span><p class="tt">Selected work</p><p class="sub">Excess mortality in Guatemala · SALURBAL life expectancy · Amenable mortality</p></div>
   </a>
-</div>
-
-<div class="full">
-<a class="tile tile-full" href="{{ '/about/' | relative_url }}">
-  <img src="{{ art }}{{ a.almond.file }}" alt="{{ a.almond.artist }}, {{ a.almond.title }}" style="object-position:50% 40%">
-  <div class="cap"><span class="tag">Now at IARC</span><p class="tt">Pediatric cancer surveillance</p><p class="sub">Global cancer epidemiology and molecular epidemiology at a global scale · Cancer Surveillance Branch, Lyon</p></div>
-</a>
 </div>
 
 <div class="two">
